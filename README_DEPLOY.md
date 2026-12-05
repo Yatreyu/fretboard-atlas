@@ -33,3 +33,5 @@
 - The app plays recorded Meta Open Sound nylon-guitar samples when the network loads them successfully, with Web Audio synthesis as a fallback. **First-use sound requires a user-initiated Play action.**
 - Rhythm/bass accompaniment is generated within the browser. The app does not listen to or score notes played on a physical guitar. Self-rated playing and objective in-app chord identification are reported separately.
 - Before publishing widely, test both the standalone URL and the embedded page on a phone and desktop, especially audio, progress persistence, and loop transitions. No live hosting or end-to-end network playback verification was performed by ChatGPT.
+
+- Testing Deployment-
