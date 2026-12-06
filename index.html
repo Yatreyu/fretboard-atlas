@@ -4,7 +4,7 @@
 <head>
 <meta charset="utf-8"/><meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/>
 <meta content="#111b2b" name="theme-color"/>
-<title>Fretboard Atlas V17.9 · Shapes → Changes → Jam</title>
+<title>Fretboard Atlas V17.14 · Readable notes and chord explorer</title>
 <style>
 :root{--bg:#0d1624;--panel:#182537;--panel2:#202f44;--line:#344458;--ink:#eff4fa;--muted:#aab9c9;--accent:#d9e7bc;--gold:#e7c78a;--ok:#9ed6a6;--bad:#f0a5a5;--shadow:0 18px 44px #02081260;--c1:#f39d88;--c2:#f2bd71;--c3:#f1e18c;--c4:#9de1b7;--c5:#8bcdf2;--c6:#b2b4ff;--c7:#e7a9e6}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#1a3044 0%,#0d1624 42%,#0a1220 100%);color:var(--ink);font:15px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100vh}button,input,select{font:inherit}button{cursor:pointer}button:disabled{opacity:.4;cursor:not-allowed}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #d3e0a6;outline-offset:2px}.shell{max-width:1220px;margin:auto;padding:24px clamp(12px,3vw,30px) 70px}h1,h2,h3,p{margin-top:0}h1{font:600 clamp(27px,4.2vw,43px)/1.06 Georgia,serif;letter-spacing:-.02em;margin:5px 0 8px}h2{font:600 24px/1.1 Georgia,serif;margin:0}h3{font-size:16px;margin:0 0 10px;font-weight:700}p{color:var(--muted)}.topline,.sectionhead,.spread{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.eyebrow{color:var(--gold);font-size:10px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}.subhead{max-width:720px;margin-bottom:0}.tag{border:1px solid #466071;background:#203549;border-radius:50px;padding:6px 12px;color:#e1eacb;font-size:12px;white-space:nowrap}.panel{border:1px solid #35475b;border-radius:18px;background:linear-gradient(145deg,#1b2a3c,#142234);box-shadow:var(--shadow);padding:19px}.topgrid{display:grid;grid-template-columns:minmax(340px,.97fr) minmax(340px,1.03fr);gap:18px;margin-top:22px}.daily{background:linear-gradient(120deg,#213c42 0%,#1b2b3b 65%,#182539 100%);border:1px solid #557474;display:flex;flex-direction:column;gap:15px}.daily h2{font-size:clamp(26px,3vw,34px)}.statrow{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.stat{border:1px solid #405967;border-radius:12px;padding:12px 10px;background:#ffffff08}.stat strong{display:block;font-size:22px;line-height:1.1}.stat span{color:var(--muted);font-size:11px}.button{border:1px solid #63768a;background:#283a4e;color:#f3f6fb;border-radius:11px;padding:10px 15px;font-size:13px;font-weight:700;min-height:42px}.button:hover{background:#364c60}.button.primary{background:#d8e7c4;color:#152a29;border-color:#d8e7c4}.button.primary:hover{background:#f0f6dc}.button.gold{background:#e4c994;color:#27303a;border-color:#e4c994}.button.ghost{background:transparent}.button.small{padding:6px 10px;min-height:32px;font-size:12px}.buttons{display:flex;gap:8px;flex-wrap:wrap}.circlepanel{display:flex;flex-direction:column}.circlewrap{width:min(100%,420px);margin:8px auto 0;position:relative;aspect-ratio:1}.wheel{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.keypad{position:absolute;inset:0}.keybutton{position:absolute;transform:translate(-50%,-50%);width:clamp(39px,8vw,54px);min-height:42px;background:transparent;border:1px solid transparent;color:#eef4fa;border-radius:12px;display:grid;place-content:center;line-height:1.05;text-align:center}.keybutton:hover{background:#ffffff20}.keybutton[aria-pressed="true"]{background:#e4cd9b;color:#122336;border-color:#fff1cc;box-shadow:0 3px 15px #e5cd9b50}.keybutton span{font-weight:800;font-size:15px}.keybutton small{font-size:10px;opacity:.8}.circlemid{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center;pointer-events:none}.circlemid span{font-size:10px;color:#bdc9d2;letter-spacing:.16em}.circlemid strong{display:block;font:600 32px Georgia,serif;line-height:1.1}.circlemid small{display:block;color:var(--muted);font-size:11px}.section{margin-top:20px}.progressbar{height:9px;background:#344558;border-radius:99px;overflow:hidden}.progressbar>div{height:100%;background:linear-gradient(90deg,#a1c9ae,#e4d8a6);width:0%;transition:width .25s}.muted{color:var(--muted)}.tiny{font-size:12px}.fretcard{margin-top:13px}.chunkmenu{display:flex;gap:7px;overflow-x:auto;padding:10px 0 3px;scrollbar-color:#64798c #182739}.chunkpill{border:1px solid #45576a;background:#1e3044;color:#eaf0f7;border-radius:10px;min-width:81px;padding:8px 7px;font-size:11px;line-height:1.3;flex:0 0 auto;text-align:center}.chunkpill b{display:block;font-size:13px}.chunkpill.active{border-color:#e5d1a1;box-shadow:inset 0 0 0 1px #e5d1a1;background:#3b4048}.chunkpill.done{border-color:#75a990;color:#aee0bb}.chunkpill.due:after{content:' · review';font-size:9px;color:#efc482}.legend{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin:12px 0}.degree{display:inline-flex;align-items:center;gap:5px;padding:3px 7px;border:1px solid #405366;border-radius:7px;font-size:12px}.dot{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;color:#1b293c;font-size:10px;font-weight:900}.controlstrip{display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin:12px 0}.switch{display:inline-flex;align-items:center;gap:7px;font-size:12px;color:#c7d5e1}.switch input{accent-color:#cfe2b7;width:16px;height:16px}.boardscroll{overflow-x:auto;overflow-y:hidden;border:1px solid #43556a;border-radius:13px;background:#263344;scrollbar-color:#6b8598 #263344;scroll-behavior:smooth}.fretboard{min-width:940px;width:max-content;padding:13px 15px 12px 0}.fretrow{display:grid;grid-template-columns:58px repeat(16,54px);align-items:center;height:55px}.fretrow.header{height:31px;font-size:11px;color:#a9bacc}.stringname{position:sticky;left:0;z-index:5;display:flex;align-items:center;justify-content:center;height:54px;min-width:58px;background:#263344;color:#a2bccd;font-size:13px;font-weight:800;border-right:5px double #b7a27b}.stringname em{font-size:9px;color:#91a5b7;font-weight:400;font-style:normal;margin-left:3px}.fretlabel{text-align:center;min-width:54px}.fretcell{position:relative;height:54px;display:flex;align-items:center;justify-content:center;border-right:2px solid #718093;background-image:linear-gradient(to bottom,transparent calc(50% - 1px),#aca187 calc(50% - 1px),#aca187 calc(50% + 1px),transparent calc(50% + 1px));transition:background-color .1s}.fretcell.nut{border-right:4px solid #d0c8ad}.fretcell.marker{background-color:#ffffff05}.fretcell.focus{background-color:#b5c9a515}.fretcell:not(.focus){opacity:.65}.fretcell.outside:before{content:'';position:absolute;inset:0;background:#09152320;pointer-events:none}.note{border:0;border-radius:50%;width:36px;height:36px;display:grid;align-content:center;justify-items:center;line-height:1.03;color:#102437;box-shadow:0 3px 8px #07142278;font-weight:900;padding:2px}.note .n-name{font-size:11px}.note .n-degree{font-size:9px;opacity:.85}.note.hiddenlabel .n-name{font-size:17px}.note:active{transform:scale(.94)}.note[aria-disabled="true"]{filter:saturate(.6);opacity:.5}.fretcell.empty button{display:none}.fretcell.correct{background-color:#70bd7859}.fretcell.wrong{background-color:#dc706c50}.fretcell.target-glow .note{outline:2px solid #fff;outline-offset:2px}.inlay{position:absolute;bottom:3px;left:calc(50% - 3px);width:6px;height:6px;border-radius:50%;background:#bdc9d560;pointer-events:none}.lesson-grid{display:grid;grid-template-columns:1.18fr .82fr;gap:18px;margin-top:20px}.step{display:flex;align-items:flex-start;gap:11px;padding:11px 0;border-bottom:1px solid #364758}.step:last-child{border:0}.stepnum{flex:0 0 27px;height:27px;border-radius:50%;background:#30475a;display:grid;place-items:center;font-size:12px;font-weight:800;color:#dbe7b9}.step h3{margin:0;font-size:13px}.step p{font-size:12px;margin:4px 0 0}.quizhead{display:flex;justify-content:space-between;align-items:center;gap:10px}.quizgoal{font-size:20px;font-weight:700;margin:12px 0}.quizgoal strong{color:#e1d2a8}.quizfeedback{font-size:12px;min-height:38px;color:#c4d4e3}.rating{display:flex;flex-wrap:wrap;gap:7px}.rating .button{flex:1;min-width:95px}.tip{background:#2a3b4c;border:1px solid #465c70;border-left:3px solid #e8cd8f;border-radius:9px;padding:10px 12px;font-size:12px;color:#d8e4ee;margin-top:11px}.tip p{margin:5px 0 0;font-size:12px}.audioctrl{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.tempo{accent-color:#d7dfb0;width:120px}.select{border:1px solid #50657b;background:#26384d;color:#e9f0fa;padding:10px;border-radius:10px;max-width:100%;font-size:13px}.audioinfo{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:15px}.note-card{border-radius:10px;padding:11px;background:#27394c;border:1px solid #425569}.note-card b{display:block;color:#e9e3bd;font-size:12px}.note-card span{font-size:12px;color:#b6c7d5}.footer{margin-top:25px;border-top:1px solid #304456;padding-top:17px;font-size:12px;color:#a7b8c8}.hide{display:none!important}.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#dce7c5;color:#14232a;border:1px solid #a3b69c;padding:10px 16px;border-radius:13px;z-index:30;box-shadow:0 8px 30px #0009;max-width:90%;text-align:center;font-size:13px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .2s}.toast.show{opacity:1}.kbd{display:inline-block;background:#334658;border-radius:5px;padding:0 5px;font-size:12px;color:#e6d9af}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(max-width:850px){.topgrid,.lesson-grid{grid-template-columns:1fr}.circlewrap{width:min(100%,390px)}.panel{padding:14px}.shell{padding:17px 12px 65px}.sectionhead{align-items:flex-start}.statrow{gap:5px}.stat{padding:10px 7px}.stat strong{font-size:18px}}@media(max-width:430px){.keybutton{width:38px;min-height:35px}.keybutton span{font-size:13px}.keybutton small{font-size:9px}.circlemid strong{font-size:25px}.circlewrap{width:100%}.audioinfo{grid-template-columns:1fr}.note{width:34px;height:34px}}
@@ -781,10 +781,130 @@ body.key-explorer-active .fretcell.outside:has(.note){opacity:1}
 @media(max-width:1020px){.learn-along-bar{position:relative;z-index:25}.companion-panel .companion-head #companionReplay{min-height:35px}.neck-display-options-body{right:0}}
 @media(max-width:520px){.learn-along-bar{gap:7px;padding:9px}.learn-along-intro{flex-basis:100%;min-width:0}.learn-along-actions{flex:1 1 auto}.learn-along-actions button{font-size:11px;padding:8px 9px;flex:1 1 auto}.neck-display-options{margin-left:0}.neck-display-options summary{font-size:10px;padding:6px}.companion-head strong{font-size:11px;flex:1 0 45%}.companion-head button{min-height:35px}}
 @media(prefers-reduced-motion:reduce){.learn-along-actions button,.neck-display-options summary{transition:none}}
+</style>
+<style>
+/* V17.11 · all high-frequency learning controls share the unused toolbar above the neck. */
+.topline{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.topline .visually-hidden{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important}
+.topline .fifths-top-button{position:static;flex:0 0 67px;width:67px;height:57px;margin-left:auto;grid-template-rows:29px 15px;border-color:#ad9c74;background:#263a42}
+.topline .fifths-top-button svg{width:30px;height:30px}.topline .fifths-top-button span{font-size:10px}
+.board-stage .board-context-tools{display:none}
+.quick-controls-dock{display:flex;flex-wrap:wrap;align-items:center;gap:5px 9px;margin:3px 0 1px;padding:5px 8px;border:1px solid #3e5967;border-radius:11px;background:linear-gradient(105deg,#162b3d,#172f3a);min-width:0}
+.neck-toolbar-cluster{display:flex;align-items:center;gap:4px;min-width:0;max-width:100%}
+.neck-toolbar-label{font-size:10px;color:#b9cad4;font-weight:800;white-space:nowrap;padding:0 2px}
+.quick-slot{display:flex;align-items:center;min-width:0}
+.quick-controls-dock .key-view-shortcuts{gap:2px;padding:2px}
+.quick-controls-dock .key-view-shortcuts button{height:38px;min-height:38px;min-width:47px;padding:3px 5px;font-size:12px}
+.quick-controls-dock .key-view-shortcuts button[data-key-view="both"]{min-width:50px}
+.quick-controls-dock .degree-frame-controls{gap:2px;flex-wrap:nowrap}
+.quick-controls-dock .degree-frame-controls .tiny{display:none}
+.quick-controls-dock .degree-frame-controls button{height:38px;min-height:38px;padding:5px 9px;font-size:11px}
+.quick-controls-dock #geometryGroups.segment-buttons{display:flex;grid-template-columns:none;gap:2px;padding:2px;width:auto;max-width:100%;flex-wrap:nowrap}
+.quick-controls-dock #geometryGroups .group-guitar-button{display:grid;place-items:center;min-height:38px;height:38px;min-width:39px;width:39px;padding:3px 2px;border-radius:6px;gap:0}
+.quick-controls-dock #geometryGroups .group-guitar-label{font-size:10px;font-weight:800;line-height:1.15;letter-spacing:-.035em}
+.quick-controls-dock #studyOrderButtons.study-order-grid{display:flex;grid-template-columns:none;width:auto;gap:3px;padding:2px}
+.quick-controls-dock #studyOrderButtons.study-order-grid button,
+.quick-controls-dock #geometryInversions .inversion-graphic-button{height:75px;min-height:75px;max-height:75px;width:73px;min-width:73px;max-width:73px;padding:4px 3px;gap:2px;flex:0 0 73px;border-radius:8px;justify-content:center}
+.quick-controls-dock #studyOrderButtons .route-card-icon{width:37px;height:37px;border-radius:8px;flex:0 0 37px}
+.quick-controls-dock #studyOrderButtons .route-card-label{font-size:9.5px;line-height:1.07;max-width:67px;white-space:normal}
+.quick-controls-dock #studyOrderButtons .route-mm-half{font-size:16px}
+.quick-controls-dock #studyOrderButtons .route-string-icon{gap:3px;padding:6px}
+.quick-controls-dock #geometryInversions.segment-buttons{padding:2px;gap:3px;max-width:100%}
+.quick-controls-dock #geometryInversions .inversion-stack{height:39px;min-height:39px;gap:2px;padding:1px 0}
+.quick-controls-dock #geometryInversions .inv-dot{width:17px;height:10px}
+.quick-controls-dock #geometryInversions .inv-label{font-size:11px}
+.quick-controls-dock #geometryInversions .inv-sprout{height:11px;width:12px}
+.quick-controls-dock .shape-route-cluster{margin-left:auto}
+.learn-along-bar.lesson-pinned .learn-along-intro{display:none!important}
+.learn-along-bar.lesson-pinned{gap:7px;padding:6px 9px}
+/* Scale the single visible note label; keep the two-line letter-and-degree view compact. */
+.fretcell .note.solo-label .n-name,.open-cell .open-note.solo-label .n-name{font-size:clamp(16px,1.6vw,23px);line-height:1.0;font-weight:950;letter-spacing:-.05em;text-align:center}
+.note.solo-label .n-degree,.open-note.solo-label .n-degree{display:none}
+#neckSection:fullscreen .fretcell .note.solo-label .n-name,
+#neckSection:fullscreen .open-cell .open-note.solo-label .n-name{font-size:clamp(21px,2vw,27px)}
+#neckSection:fullscreen .fretcell .note,#neckSection:fullscreen .open-cell .open-note{width:clamp(40px,3.2vw,55px);height:clamp(40px,3.2vw,55px)}
+.n-name:has(.chord-numeral),.n-degree:has(.chord-numeral),.morph-pin-number:has(.chord-numeral){display:flex;justify-content:center;gap:1px;align-items:baseline;white-space:nowrap}
+.chord-numeral{font-weight:950;color:#923e3f;text-shadow:0 0 .6px #fff1dd}
+.key-numeral{font-weight:900;color:#183e69}
+.degree-divider{color:#54616c;font-weight:600;opacity:.75}
+.note.solo-label .n-name:has(.chord-numeral){font-size:clamp(12px,1.2vw,17px)}
+.borrow-semitone-track.reverse::after{left:-1px;right:auto;transform:translateY(-50%) rotate(180deg)}
+.morph-motion.borrow-semitone-anchor{z-index:42}
+.morph-motion .borrow-semitone-moving-pin{background:#f0c377}
+.geometry-strings-row,.geometry-inversions-row,.lesson-sequencing{display:none!important}
+@media(max-width:1250px){.quick-controls-dock .shape-route-cluster{margin-left:0}}
+@media(max-width:800px){
+ .quick-controls-dock{align-items:flex-start;gap:5px 7px;padding:6px}
+ .quick-controls-dock .degree-strings-cluster{flex-wrap:wrap}
+ .quick-controls-dock .shape-route-cluster{margin-left:0}
+ .neck-toolbar-label{font-size:9px}
+ .quick-controls-dock #studyOrderButtons.study-order-grid button,.quick-controls-dock #geometryInversions .inversion-graphic-button{height:68px;min-height:68px;max-height:68px;min-width:65px;width:65px;max-width:65px;flex-basis:65px}
+ .quick-controls-dock #studyOrderButtons .route-card-icon{width:32px;height:32px;flex-basis:32px}
+ .quick-controls-dock #studyOrderButtons .route-card-label{font-size:9px}
+ .fretcell .note.solo-label .n-name,.open-cell .open-note.solo-label .n-name{font-size:17px}
+}
+@media(max-width:450px){
+ .quick-controls-dock{padding:5px;gap:5px}
+ .quick-controls-dock .key-view-shortcuts button{min-width:43px;height:37px;min-height:37px;font-size:10px}
+ .quick-controls-dock .key-view-shortcuts button[data-key-view="both"]{min-width:43px}
+ .quick-controls-dock .degree-frame-controls button{padding:5px 7px;font-size:10px;height:37px;min-height:37px}
+ .quick-controls-dock #geometryGroups .group-guitar-button{width:37px;min-width:37px;height:37px;min-height:37px}
+}
+</style>
+
+<style>
+/* V17.14: high contrast chord numerals; diameter-aware lettering; grouped chord map. */
+.chord-numeral{color:#fff;font-weight:inherit;font-size:inherit;-webkit-text-stroke:.65px #111;paint-order:stroke fill;text-shadow:0 0 1px #000,0 .5px 0 #000}
+.key-numeral{font-size:inherit;font-weight:inherit;color:#17344c}
+.note,.open-note{container-type:inline-size;letter-spacing:-.045em;line-height:1;gap:0}
+.fretcell .note .n-name,.open-cell .open-note .n-name,.fretcell .note .n-degree,.open-cell .open-note .n-degree{font-size:var(--fit,42cqi)!important;font-weight:900;line-height:1;opacity:1;max-width:100%;white-space:nowrap;letter-spacing:-.045em}
+.note .n-degree:empty,.open-note .n-degree:empty,.note .n-name:empty,.open-note .n-name:empty{display:none!important}
+.note.hiddenlabel .n-name,.open-note.hiddenlabel .n-name{font-size:55cqi!important}
+.note .degree-divider,.open-note .degree-divider{font-size:.8em;opacity:.8}
+#geometryMatrix{grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;align-items:start}
+.map-string-group{display:grid;gap:6px;border:1px solid #40596b;background:#14283b;border-radius:11px;padding:6px;min-width:0}
+#geometryMatrix .map-string-header{display:flex;flex-direction:column;align-items:center;gap:5px;width:100%;min-height:84px;padding:7px;background:#203548}
+#geometryMatrix .map-string-header[aria-pressed=true]{background:#39493f;border-color:#f1d899}
+.map-string-header .mini-guitar{width:min(84%,100px);height:48px}
+#geometryMatrix .map-string-header strong{font-size:12px;color:#e7edf0}
+.map-chord-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+#geometryMatrix .map-chord{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:6px 2px;min-height:58px}
+#geometryMatrix .map-chord[aria-pressed=true]{background:#5b4d39;border-color:#ffdf92;box-shadow:inset 0 0 0 1px #ffdf9277}
+.map-tones{display:flex;justify-content:center;gap:2px;max-width:100%}
+.map-tone{width:clamp(16px,1.65vw,25px);height:clamp(16px,1.65vw,25px);border-radius:50%;display:grid;place-items:center;font-size:clamp(8px,.8vw,12px);line-height:1;color:#172b3d;font-weight:850;letter-spacing:-.06em;box-shadow:0 1px 3px #0006}
+@media(max-width:1050px){#geometryMatrix{grid-template-columns:repeat(2,minmax(0,1fr))}.map-tone{width:22px;height:22px;font-size:10px}}
+@media(max-width:450px){#geometryMatrix{gap:5px}.map-string-group{padding:4px}.map-chord-grid{grid-template-columns:1fr}.map-tone{width:23px;height:23px;font-size:11px}}
+</style>
+<style>
+#quickControlsDock .degree-frame-controls[hidden]{display:none!important}
+#quickControlsDock .note-display-cluster{flex-wrap:wrap;gap:5px}
+body:not(.shape-controls-enabled) #quickControlsDock .shape-route-cluster,body:not(.shape-controls-enabled) #quickControlsDock .inversions-cluster{display:none!important}
+#quickControlsDock [data-key-view="names"]{font-size:11px;letter-spacing:0}
+.morph-triad-nav{display:inline-flex;gap:4px}.morph-triad-nav button{min-width:32px}
+.borrow-demo-pin{display:flex!important;flex-direction:column;gap:0;line-height:1.05}
+.map-tone:has(.degree-divider){display:flex;align-items:center;justify-content:center;font-size:8px;gap:0}
+</style><style>
+/* V17.14: split Alchemy into controls and a flowing explanation, no internal scrolling. */
+.alchemy-lower[hidden]{display:none!important}
+.alchemy-lower{margin-top:9px;padding:10px 13px;border:1px solid #577875;border-radius:12px;background:linear-gradient(115deg,#1d3b40,#182b3f);color:#d9e5e9}
+.alchemy-lower h3{font:600 16px Georgia,serif;color:#f0dfb5;margin:0 0 6px}
+.alchemy-explanation{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px 12px;align-items:start;font-size:12px;line-height:1.5}
+.alchemy-explanation #morphInstruction{grid-column:1/-1;margin:0!important}
+.alchemy-explanation #morphDegreeLesson{grid-column:1;margin:0}
+.alchemy-explanation #morphTheory{grid-column:2;margin:0;color:#d9e5e9}
+.alchemy-explanation #morphFeedback{grid-column:1/-1}
+.board-practice-grid.alchemy-split .companion-panel{position:relative;top:auto;max-height:none;overflow:visible;overscroll-behavior:auto}
+.alchemy-split #morphLab>.lesson-pin-line,.alchemy-split #morphLab>p:not([id]){display:none}
+.alchemy-split #morphLab h3{margin:3px 0 5px}
+.alchemy-split #morphChoices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;margin:7px 0}
+.alchemy-split #morphChoices button{white-space:normal;line-height:1.2;min-height:34px}
+.alchemy-split .morph-identity{margin:7px 0;gap:5px}
+.alchemy-split .morph-actions{margin:7px 0 0;gap:5px}
+@media(max-width:1020px){.board-practice-grid.alchemy-split{display:flex;flex-direction:column;gap:9px}.alchemy-split .fret-workspace{width:100%}.board-practice-grid.alchemy-split .companion-panel{position:static;width:100%;max-height:none;overflow:visible;box-shadow:none}.alchemy-explanation{grid-template-columns:1fr}.alchemy-explanation #morphTheory,.alchemy-explanation #morphDegreeLesson{grid-column:1}.alchemy-split .companion-panel.minimized{max-height:none}}
 </style></head>
 <body>
 <main class="shell">
-<header class="topline"><div><div class="eyebrow">Guitar · Hear / Find / Play / Remember</div><h1>Fretboard Atlas <span class="tiny" style="font-size:11px;color:#dfc78b">V17.10</span></h1><p class="subhead">Learn fretboard positions, move triad shapes between chords, and improvise over real changes.</p></div><span class="tag" id="dateBadge">Practice &amp; reviews</span></header>
+<header class="topline"><div><div class="eyebrow">Guitar · Hear / Find / Play / Remember</div><h1>Fretboard Atlas <span class="tiny" style="font-size:11px;color:#dfc78b">V17.14</span></h1><p class="subhead">Learn fretboard positions, move triad shapes between chords, and improvise over real changes.</p></div><span class="tag" id="dateBadge">Practice &amp; reviews</span></header>
 <section class="panel section board-stage" id="neckSection">
 <div class="sectionhead"><div class="board-ident"><div class="eyebrow">Fretboard practice · positions & movable chords</div><div class="board-heading"><h2 id="neckTitle">Choose your first chord</h2><span aria-label="Learning chord function" class="roman-badge" hidden="" id="romanBadge"></span><span aria-live="off" class="backing-roman" hidden="" id="backingRoman"></span><button class="start-key" id="changeStart" title="Choose a different tonic chord" type="button">Change starting chord</button></div><p class="tiny" id="chunkDescription">Choose your starting chord below.</p></div><div aria-label="One-minute backing track" class="playback-head"><label class="tiny muted" for="progression">Progression</label><select aria-label="Backing progression" class="select" id="progression"><option value="1451">I – IV – V – I</option><option value="1564">I – V – vi – IV</option><option value="2511">ii – V7 – I – I</option><option value="custom">Custom progression…</option></select><div id="customProgressionBox" class="custom-progression" hidden><input id="customProgressionInput" type="text" value="E 2 5 1" spellcheck="false" autocapitalize="off" aria-label="Custom progression, such as E 2 5 1 or ii V7 I" placeholder="E 2 5 1"/><button id="applyCustomProgression" type="button" class="button small gold">Apply</button><span id="customProgressionMessage" class="tiny" aria-live="polite">E 2 5 1 = F♯m · B7 · E</span></div><div aria-label="Backing tempo" class="tempo-adjust" role="group"><button aria-label="Decrease tempo" id="tempoDown" type="button">−</button><strong id="tempoLabel">96 BPM</strong><button aria-label="Increase tempo" id="tempoUp" type="button">+</button></div><button aria-keyshortcuts="Space" class="button gold" id="toggleBacking" type="button">▶ Play <small>(spacebar)</small></button><span aria-live="off" class="track-time" id="trackClock">0:00 / 1:00 ↻</span></div><div class="buttons neck-nav"><button class="button small" id="prevChunk">← Previous</button><button class="button small" id="nextChunk">Next →</button><button class="button small ghost" id="fullView">⛶ Full screen</button></div></div><div class="anticipation-setting"><button aria-pressed="false" class="anticipate-toggle" id="anticipateToggle" title="Outline current chord tones and preview the next chord on beat four" type="button">◎ Chord anticipation <b id="anticipateState">OFF</b></button><span class="anticipate-key" id="anticipateKey"><span class="anticipate-role"><b class="anticipate-dot" style="background:#f39d88">1</b>root</span><span class="anticipate-role"><b class="anticipate-dot" style="background:#f1e18c">3</b>third</span><span class="anticipate-role"><b class="anticipate-dot" style="background:#8bcdf2">5</b>fifth</span></span><button type="button" id="v17FocusNeck" class="v17-neck-toggle" aria-pressed="false" hidden>Show alternative shapes · OFF</button></div>
 <div class="board-context-tools" aria-label="Fretboard learning controls">
@@ -862,7 +982,7 @@ body.key-explorer-active .fretcell.outside:has(.note){opacity:1}
     <button type="button" data-morph="dominant">Minor v → major V</button>
     <button type="button" data-morph="sus">Raise the V third</button>
   </div>
-  <div class="morph-identity"><div class="morph-chord"><small>BEFORE</small><b id="morphFrom">Select a triad</b></div><span class="morph-arrow" aria-hidden="true">→</span><div class="morph-chord"><small>AFTER</small><b id="morphTo">New chord</b></div><span class="tag" id="morphVoicing">Same three strings</span></div>
+  <div class="morph-identity"><div class="morph-chord"><small>BEFORE</small><b id="morphFrom">Select a triad</b></div><span class="morph-arrow" aria-hidden="true">→</span><div class="morph-chord"><small>AFTER</small><b id="morphTo">New chord</b></div><span class="tag" id="morphVoicing">Same three strings</span><span class="morph-triad-nav"><button class="button small" id="morphPrevTriad" type="button" aria-label="Previous triad">←</button><button class="button small" id="morphNextTriad" type="button" aria-label="Next triad">→</button></span></div>
   <p class="morph-instruction" id="morphInstruction" aria-live="polite">Move one note while the other two stay.</p>
   <div class="morph-degree-lesson" id="morphDegreeLesson" aria-live="polite">Key degrees and chord degrees will be explained here for each move.</div>
   <p id="morphTheory">Choose a transformation to compare the harmony.</p>
@@ -945,7 +1065,7 @@ body.key-explorer-active .fretcell.outside:has(.note){opacity:1}
    <div class="tiny muted" id="shapeOverlayHelp">Move the same fingering to other chords of the same quality. Grey notes show other inversions through fret 12.</div>
    <details class="geometry-theory-lab" id="geometryTheoryLab"><summary>Optional theory · transform major → minor → diminished</summary><p class="tiny muted">This is a separate shape experiment. The main lesson always uses chords that belong to the selected key.</p><div class="geometry-row"><div class="segment-buttons" id="geometryQualities" role="group" aria-label="Optional chord-quality experiment"><button type="button" data-quality="diatonic">In key</button><button type="button" data-quality="major">Major</button><button type="button" data-quality="minor">Minor · ♭3</button><button type="button" data-quality="dim">Dim · ♭3, ♭5</button></div></div></details>
    <div id="geometryLesson" class="geometry-lesson" aria-live="polite"></div>
-   <details id="geometryMap" class="geometry-map"><summary>Seven chords × four string groups · explore movable triads and inversions</summary><div class="geometry-matrix" id="geometryMatrix"></div></details>
+   <details id="geometryMap" class="geometry-map" open><summary>Seven chords × four string groups · explore movable triads and inversions</summary><div class="geometry-matrix" id="geometryMatrix"></div></details>
  </div>
  </section><div class="fold-panels secondary-panels" id="foldPanels"><section class="panel daily fold-panel" data-panel="daily" id="dailyPanel"><div class="review-intro"><div class="eyebrow">Personal practice plan</div><h2 id="dailyTitle">Reviews &amp; next lessons</h2><p class="tiny muted" id="dailyDescription">Retain today's notes with short, spaced retrieval.</p></div>
 <div class="review-statline"><span><strong id="masteredCount">0/0</strong> mastered</span><span><strong id="reviewCount">0</strong> due now</span><span><strong id="practiceCount">0</strong> practice days</span></div>
@@ -1092,7 +1212,7 @@ function chordRoleNames(ch){
 function degreeReferenceUI(){
  const controls=$('degreeFrameControls'),caption=$('degreeFrameCaption');if(!controls||!caption)return;
  const chordMode=state.studyMode!=='scale';
- controls.hidden=!chordMode;caption.hidden=!chordMode;
+ controls.hidden=!['both','degrees'].includes(state.noteView);caption.hidden=!chordMode||controls.hidden;
  controls.querySelectorAll('button').forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.degreeFrame===state.degreeFrame)));
  if(!chordMode)return;
  const ch=activeChord(),pcs=chordPitchClasses(ch),roles=chordRoleNames(ch),keyRoles=pcs.map(keyDegreeDisplay);
@@ -1149,6 +1269,16 @@ function borrowedCandidates(){
 // reference a chord number uses. They must never force a lesson-mode change.
 function chordFrameNumber(chordNumber,keyNumber){
  return state.degreeFrame==='key'?keyNumber:state.degreeFrame==='both'?chordNumber+'·'+keyNumber:chordNumber;
+}
+function degreeNumberMarkup(value, chordOnly=state.degreeFrame==='chord'){
+ const text=String(value??'');
+ if(!text.includes('·'))return chordOnly&&text?`<span class="chord-numeral">${escapeHtml(text)}</span>`:escapeHtml(text);
+ const [chord,key]=text.split('·');
+ return `<span class="chord-numeral">${escapeHtml(chord)}</span><span class="degree-divider" aria-hidden="true">/</span><span class="key-numeral">${escapeHtml(key)}</span>`;
+}
+function noteLabelFit(value,twoLines){
+ const text=String(value??'');const glyphs=Array.from(text).reduce((n,c)=>n+('♭♯↑·/𝄫'.includes(c)?.58:1),0);
+ return Math.min(twoLines?48:state.noteView==='names'?54:76, 145/Math.max(1,glyphs));
 }
 function labelForFretNote(d){
  const inKey=scalePCs().indexOf(d.pc),foreign=inKey<0?foreignNoteInfo(d.pc):null;
@@ -1293,21 +1423,27 @@ function borrowSemitoneShape(item){
  if(!shifted)return null;
  return {before:beforePositions,after:afterPositions,shifted};
 }
-function drawBorrowSemitoneArrow(move,shape){
- const board=$('fretboard'),{row,fromFret,toFret}=shape.shifted;
+function drawMovingNoteArrow({row,fromFret,toFret,fromName,toName,extraClass=''}){
+ const board=$('fretboard');if(!board||fromFret===toFret)return;
  const from=board.querySelector(`[data-row="${row}"][data-fret="${fromFret}"].fretcell, [data-row="${row}"][data-fret="${fromFret}"].open-cell`);
  const to=board.querySelector(`[data-row="${row}"][data-fret="${toFret}"].fretcell, [data-row="${row}"][data-fret="${toFret}"].open-cell`);
  if(!from||!to)return;
- const r=board.getBoundingClientRect(),a=from.getBoundingClientRect(),b=to.getBoundingClientRect();
- const x=a.left+a.width/2-r.left,y=a.top+a.height/2-r.top,dx=b.left+b.width/2-(a.left+a.width/2);
- const arrow=document.createElement('span');arrow.className='borrow-semitone-track';
- arrow.style.left=(x+13)+'px';arrow.style.top=y+'px';arrow.style.width=Math.max(11,dx-27)+'px';arrow.setAttribute('aria-hidden','true');board.appendChild(arrow);
- const anchor=document.createElement('span');anchor.className='borrow-semitone-anchor';
+ const rect=board.getBoundingClientRect(),a=from.getBoundingClientRect(),b=to.getBoundingClientRect();
+ const x=a.left+a.width/2-rect.left,y=a.top+a.height/2-rect.top;
+ const targetX=b.left+b.width/2-rect.left,dx=targetX-x;
+ const arrow=document.createElement('span');arrow.className='borrow-semitone-track'+(dx<0?' reverse':'')+(extraClass?' '+extraClass:'');
+ arrow.style.left=(Math.min(x,targetX)+13)+'px';arrow.style.top=y+'px';arrow.style.width=Math.max(9,Math.abs(dx)-26)+'px';
+ arrow.setAttribute('aria-hidden','true');board.appendChild(arrow);
+ const anchor=document.createElement('span');anchor.className='borrow-semitone-anchor'+(extraClass?' '+extraClass:'');
  anchor.style.left=x+'px';anchor.style.top=y+'px';anchor.style.setProperty('--travel-x',dx+'px');
  const pin=document.createElement('span');pin.className='borrow-semitone-moving-pin';
- const old=document.createElement('span');old.className='borrow-semitone-before';old.textContent=move.fromName;
- const next=document.createElement('span');next.className='borrow-semitone-after';next.textContent=move.toName;
+ const old=document.createElement('span');old.className='borrow-semitone-before';old.textContent=fromName;
+ const next=document.createElement('span');next.className='borrow-semitone-after';next.textContent=toName;
  pin.append(old,next);anchor.appendChild(pin);anchor.setAttribute('aria-hidden','true');board.appendChild(anchor);
+}
+function drawBorrowSemitoneArrow(move,shape){
+ const {row,fromFret,toFret}=shape.shifted;
+ drawMovingNoteArrow({row,fromFret,toFret,fromName:move.fromName,toName:move.toName});
 }
 function drawBorrowDemoNotes(){
  document.querySelectorAll('.borrow-demo-pin,.borrow-semitone-anchor,.borrow-semitone-track').forEach(el=>el.remove());
@@ -1321,7 +1457,7 @@ function drawBorrowDemoNotes(){
   if(!el)return;
   const pin=document.createElement('span'),isForeign=!key.has(frame.pcs[i]);
   pin.className='borrow-demo-pin'+(isForeign?' chromatic':'');
-  pin.textContent=frame.names[i];pin.style.setProperty('--demo-halo',isForeign?'#f1b765':DEGREE_COLORS[scalePCs().indexOf(frame.pcs[i])]);
+  pin.innerHTML=morphPinMarkup(frame.pcs[i],frame.pcs[0]).html;pin.style.setProperty('--demo-halo',isForeign?'#f1b765':DEGREE_COLORS[scalePCs().indexOf(frame.pcs[i])]);
   pin.style.setProperty('--demo-background',isForeign?'#efc879':DEGREE_COLORS[scalePCs().indexOf(frame.pcs[i])]);
   pin.style.animationDelay=(i*.14)+'s';pin.setAttribute('aria-hidden','true');
   el.appendChild(pin);
@@ -1478,14 +1614,14 @@ function legend(){
   let chord=activeChord(),names=chord.names;
   let roles=state.studyMode==='triad'?['1',chord.quality==='major'?'3':'♭3',chord.shell?(chord.intervals[2]===11?'7':chord.intervals[2]===10?'♭7':'𝄫7'):chord.quality==='dim'?'♭5':'5']:['1',state.seventhKind==='dom7'?'3':'♭3',state.seventhKind==='dom7'?'5':'♭5',state.seventhKind==='dom7'?'♭7':'𝄫7'];
   const pitches=chordPitchClasses(chord);
-  html=names.map((name,i)=>`<span class="degree"><span class="dot" style="background:${state.studyMode==='triad'?chordToneColor(chord,i):colorForPitch(mod(chord.pc+chord.intervals[i],12))}">${state.degreeFrame==='key'?keyDegreeDisplay(pitches[i]):roles[i]}</span>${name}</span>`).join('');
+  html=names.map((name,i)=>`<span class="degree"><span class="dot" style="background:${state.studyMode==='triad'?chordToneColor(chord,i):colorForPitch(mod(chord.pc+chord.intervals[i],12))}">${degreeNumberMarkup(chordFrameNumber(roles[i],keyDegreeDisplay(pitches[i])))}</span>${name}</span>`).join('');
   $('modeSummary').textContent=chord.label;
  }
  $('legend').innerHTML=state.quiz&&!state.quiz.done?'<span class="tiny muted">Recall: note colours hidden.</span>':html;
  chordChoices();
  let triad=activeChord();
  $('triadTones').innerHTML=state.studyMode==='triad'||state.studyMode==='seventh'
- ?`<span class="tone-frame-head"><b>${escapeHtml(triad.label||triad.name||'Current chord')} · chord tones</b><small>Key reference: ${escapeHtml(modeLabel())}</small></span>`+triad.names.map((name,i)=>`<span class="triad-tone" title="${escapeHtml(name)} · chord ${escapeHtml(chordRoleNames(triad)[i])} · key ${escapeHtml(keyDegreeDisplay(chordPitchClasses(triad)[i]))}"><b class="tone-dot" style="background:${colorForPitch(chordPitchClasses(triad)[i])}">${chordRoleNames(triad)[i]}</b><span class="tone-label-stack"><strong>${escapeHtml(name)}</strong><small>key ${escapeHtml(keyDegreeDisplay(chordPitchClasses(triad)[i]))}</small></span></span>`).join('')
+ ?`<span class="tone-frame-head"><b>${escapeHtml(triad.label||triad.name||'Current chord')} · chord tones</b><small>Key reference: ${escapeHtml(modeLabel())}</small></span>`+triad.names.map((name,i)=>`<span class="triad-tone" title="${escapeHtml(name)} · chord ${escapeHtml(chordRoleNames(triad)[i])} · key ${escapeHtml(keyDegreeDisplay(chordPitchClasses(triad)[i]))}"><b class="tone-dot" style="background:${colorForPitch(chordPitchClasses(triad)[i])}">${degreeNumberMarkup(chordFrameNumber(chordRoleNames(triad)[i],keyDegreeDisplay(chordPitchClasses(triad)[i])))}</b><span class="tone-label-stack"><strong>${escapeHtml(name)}</strong><small>key ${escapeHtml(keyDegreeDisplay(chordPitchClasses(triad)[i]))}</small></span></span>`).join('')
  :'';
  $('triadPathControls').hidden=state.studyMode!=='triad';
  $('legend').classList.toggle('hide',state.studyMode==='triad');
@@ -1569,7 +1705,7 @@ function board(){
   if(exam&&!interleave)html+='<span class="recall-black" aria-label="Unmarked open-string position"></span>';
   else if(!quizActive&&open.visible){
    const shown=state.showNames,tonic=open.isTonic,present=labelForFretNote(open),keyColor=state.noteView==='colors'&&shown;
-   html+=`<button type="button" class="open-note ${shown?'':'hiddenlabel'} ${tonic?'open-tonic':''} ${open.support?'supporting-note':''} ${open.ghost?'shape-ghost':''} ${state.studyMode==='triad'&&!open.ghost&&open.focus&&!scalePCs().includes(open.pc)?'active-chromatic':''} ${open.foreign?'chromatic-extra':''} ${open.borrow?'borrow-candidate':''} ${keyColor?'key-color-only':''}" data-row="${row}" data-fret="0" style="background:${open.color};${open.borrow?'--borrow-halo:'+open.borrow.color+';':''}" title="${open.borrow?escapeHtml('From '+open.borrow.source+': '+open.borrow.description):''}" aria-label="Open ${str.label} string, ${escapeHtml(open.borrow?.name||open.name)}${open.foreign?', foreign to key':''}"><span class="n-name">${escapeHtml(present.main)}</span><span class="n-degree">${escapeHtml(present.sub??'')}</span><span class="open-string-id" aria-hidden="true">${str.label}</span></button>`;
+   html+=`<button type="button" class="open-note ${shown?'':'hiddenlabel'} ${shown&&(state.noteView==='names'||state.noteView==='degrees')?'solo-label':''} ${tonic?'open-tonic':''} ${open.support?'supporting-note':''} ${open.ghost?'shape-ghost':''} ${state.studyMode==='triad'&&!open.ghost&&open.focus&&!scalePCs().includes(open.pc)?'active-chromatic':''} ${open.foreign?'chromatic-extra':''} ${open.borrow?'borrow-candidate':''} ${keyColor?'key-color-only':''}" data-row="${row}" data-fret="0" style="background:${open.color};${open.borrow?'--borrow-halo:'+open.borrow.color+';':''}" title="${open.borrow?escapeHtml('From '+open.borrow.source+': '+open.borrow.description):''}" aria-label="Open ${str.label} string, ${escapeHtml(open.borrow?.name||open.name)}${open.foreign?', foreign to key':''}"><span class="n-name" style="--fit:${noteLabelFit(present.main,state.noteView==='both'&&!!present.sub)}cqi">${degreeNumberMarkup(present.main,state.noteView==='degrees'&&(state.studyMode!=='scale'||!!state.chordStage)&&state.degreeFrame==='chord')}</span><span class="n-degree" style="--fit:${noteLabelFit(present.sub,true)}cqi">${degreeNumberMarkup(present.sub??'',(state.studyMode!=='scale'||!!state.chordStage)&&state.degreeFrame==='chord')}</span><span class="open-string-id" aria-hidden="true">${str.label}</span></button>`;
   }
   if(open.romanLabel)html+=`<span class="shape-roman open-roman">${escapeHtml(open.romanLabel)}</span>`;
   html+='</span>';
@@ -1580,8 +1716,8 @@ function board(){
    if(exam&&!interleave)html+='<span class="recall-black" aria-label="Unknown note position"></span>';
    else if(!quizActive&&d.visible){
     const shown=state.showNames,present=labelForFretNote(d),keyColor=state.noteView==='colors'&&shown;
-    const classes=`note ${shown?'':'hiddenlabel'} ${d.isTonic?'tonic':''} ${d.support?'supporting-note':''} ${stage?'chord-target':''} ${stage&&d.second?'second-target':''} ${d.ghost?'shape-ghost':''} ${state.studyMode==='triad'&&!d.ghost&&d.focus&&!scalePCs().includes(d.pc)?'active-chromatic':''} ${d.foreign?'chromatic-extra':''} ${d.borrow?'borrow-candidate':''} ${keyColor?'key-color-only':''}`;
-    html+=`<button type="button" class="${classes}" data-row="${row}" data-fret="${f}" style="background:${d.color};${d.borrow?'--borrow-halo:'+d.borrow.color+';':''}" title="${d.borrow?escapeHtml('From '+d.borrow.source+': '+d.borrow.description):''}" aria-label="${escapeHtml(d.borrow?.name||d.name)}${d.foreign?', foreign to key':''}, string ${str.label}, fret ${f}"><span class="n-name">${escapeHtml(present.main)}</span><span class="n-degree">${escapeHtml(present.sub??'')}</span></button>`;
+    const classes=`note ${shown?'':'hiddenlabel'} ${shown&&(state.noteView==='names'||state.noteView==='degrees')?'solo-label':''} ${d.isTonic?'tonic':''} ${d.support?'supporting-note':''} ${stage?'chord-target':''} ${stage&&d.second?'second-target':''} ${d.ghost?'shape-ghost':''} ${state.studyMode==='triad'&&!d.ghost&&d.focus&&!scalePCs().includes(d.pc)?'active-chromatic':''} ${d.foreign?'chromatic-extra':''} ${d.borrow?'borrow-candidate':''} ${keyColor?'key-color-only':''}`;
+    html+=`<button type="button" class="${classes}" data-row="${row}" data-fret="${f}" style="background:${d.color};${d.borrow?'--borrow-halo:'+d.borrow.color+';':''}" title="${d.borrow?escapeHtml('From '+d.borrow.source+': '+d.borrow.description):''}" aria-label="${escapeHtml(d.borrow?.name||d.name)}${d.foreign?', foreign to key':''}, string ${str.label}, fret ${f}"><span class="n-name" style="--fit:${noteLabelFit(present.main,state.noteView==='both'&&!!present.sub)}cqi">${degreeNumberMarkup(present.main,state.noteView==='degrees'&&(state.studyMode!=='scale'||!!state.chordStage)&&state.degreeFrame==='chord')}</span><span class="n-degree" style="--fit:${noteLabelFit(present.sub,true)}cqi">${degreeNumberMarkup(present.sub??'',(state.studyMode!=='scale'||!!state.chordStage)&&state.degreeFrame==='chord')}</span></button>`;
    }
    if(d.romanLabel)html+=`<span class="shape-roman">${escapeHtml(d.romanLabel)}</span>`;
    if(marker)html+='<span class="inlay"></span>';html+='</div>';
@@ -1736,7 +1872,14 @@ function learnAlong(mode){
  else if(mode==='alchemy'){
   morphSetKind(morph.kind,'start');
   if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){morph.phase='after';morphRender()}
-  else morph.timers.push(setTimeout(()=>{morph.phase='after';morphRender()},learnAlongStepDelay()));
+  else {
+   const advance=()=>{
+    if(state.companionMode!=='alchemy')return;
+    morph.phase=morph.phase==='start'?'after':'start';morphRender();
+    morph.timers.push(setTimeout(advance,Math.max(1800,learnAlongStepDelay())));
+   };
+   morph.timers.push(setTimeout(advance,Math.max(1800,learnAlongStepDelay())));
+  }
  }
  updateCompanionUI();
 }
@@ -1754,6 +1897,7 @@ function setupContextualLearningControls(){
  for(const id of ['borrowPace','morphPace'])$(id).addEventListener('change',e=>setLearningPace(e.target.value));
  syncNeckQuickSettings();syncLearningPace();
 }
+const alchemySplit=[];
 function setupCompanion(){
  const scroll=$('boardscroll'),banner=$('borrowDemoBanner'),footer=$('trackStatus').closest('.spread');
  if(!scroll||!banner||!footer||$('boardPracticeWorkspace'))return;
@@ -1765,6 +1909,13 @@ function setupCompanion(){
  <div class="companion-body" id="companionBody"></div>`;
  banner.parentNode.insertBefore(workspace,banner);
  workspace.append(left,aside);left.append(banner,scroll,footer);
+ const lower=document.createElement('section');lower.id='alchemyLower';lower.className='alchemy-lower';lower.hidden=true;lower.setAttribute('aria-label','Chord Alchemy explanation');
+ lower.innerHTML='<h3>Understand the change</h3><div class="alchemy-explanation" id="alchemyExplanation"></div>';
+ left.append(lower);
+ const morphLab=$('morphLab');
+ for(const node of [$('morphInstruction'),$('morphDegreeLesson'),$('morphTheory'),$('morphFeedback')]){
+  const marker=document.createComment('alchemy original position');node.before(marker);alchemySplit.push({node,marker});
+ }
  for(const [mode,id] of [['harmony','borrowLessonLab'],['alchemy','morphLab']]){
   const original=$(id),marker=document.createElement('span');marker.className='companion-placeholder';marker.hidden=true;marker.id='companion-origin-'+mode;
   original.before(marker);companionOrigins.set(mode,{original,marker});
@@ -1781,14 +1932,21 @@ function setupCompanion(){
 function chooseCompanion(mode,scrollToNeck=true){
  if(!['harmony','alchemy'].includes(mode))mode='off';
  const side=$('companionPanel'),workspace=$('boardPracticeWorkspace');if(!side||!workspace)return;
+ // Restore the split lesson before moving its parent.
+ for(const {node,marker} of alchemySplit)marker.after(node);
+ workspace.classList.toggle('alchemy-split',mode==='alchemy');
  // Restore the former lesson to its exact original position before switching.
  for(const item of companionOrigins.values())if(item.original.parentNode===$('companionBody'))item.marker.after(item.original);
+ if(state.companionMode==='alchemy'&&mode!=='alchemy')morphClearTimers();
  state.companionMode=mode;side.hidden=mode==='off';workspace.classList.toggle('with-companion',mode!=='off');
  if(mode!=='off'){
   const node=companionOrigins.get(mode).original;$('companionBody').appendChild(node);
   state.companionMinimized=false;
   if(mode==='harmony'&&!borrowDemo.active)chooseBorrowLesson(borrowDemo.index,true);
-  if(mode==='alchemy'&&morph.phase==='off')morphSetKind(morph.kind,'start');
+  if(mode==='alchemy'){
+   for(const {node} of alchemySplit)$('alchemyExplanation').append(node);
+   if(morph.phase==='off')morphSetKind(morph.kind,'start');
+  }
  }
  updateCompanionUI();save();
  if(scrollToNeck&&mode!=='off')(window.matchMedia('(max-width:1020px)').matches?$('boardscroll'):$('neckSection')).scrollIntoView({behavior:'smooth',block:'start'});
@@ -1796,6 +1954,8 @@ function chooseCompanion(mode,scrollToNeck=true){
 function updateCompanionUI(){
  const side=$('companionPanel');if(!side)return;
  side.classList.toggle('minimized',state.companionMinimized);
+ $('alchemyLower').hidden=state.companionMode!=='alchemy'||state.companionMinimized;
+ $('learnAlongBar')?.classList.toggle('lesson-pinned',state.companionMode!=='off');
  $('companionMinimize').textContent=state.companionMinimized?'▴':'▾';
  $('companionMinimize').setAttribute('aria-label',state.companionMinimized?'Expand panel':'Minimize panel');
  document.querySelectorAll('[data-companion-mode],[data-pin-lesson],[data-companion-tab]').forEach(b=>{
@@ -2049,7 +2209,7 @@ function updateKeyThermometer(){
  $('journeyNextKey').setAttribute('aria-label','Next key '+nextName+'. '+p.percent+' percent of current key fretboard note positions learned');
 }
 function journeyUI(){
- document.body.classList.add('journey-basic');document.body.classList.toggle('journey-notes',state.journeyStage==='notes');
+ document.body.classList.toggle('shape-controls-enabled',state.journeyStage!=='notes');document.body.classList.add('journey-basic');document.body.classList.toggle('journey-notes',state.journeyStage==='notes');
  const idx=JOURNEY.indexOf(state.journeyStage),savedStages=state.journeyStages[currentJourneyKey()]||{};
  $('journeyKey').textContent=modeLabel();$('journeyProgress').textContent=`Stage ${idx+1} of 5`;
  updateKeyThermometer();
@@ -2095,7 +2255,7 @@ function geometryUI(){
  const alteredHelp=altered.length?' Altered chord tone'+(altered.length>1?'s':'')+': '+altered.map(n=>`${n.name} = ${n.degree} of ${tonicName()} ${state.tonality}, but ${n.role===0?'root':n.role===1?'third':ch.shell?'seventh':'fifth'} of ${ch.label}`).join('; ')+'. These notes appear neutral grey because they fall outside the seven-note natural-key palette.':'';
  $('shapeOverlayHelp').textContent=(state.shellMode?'Other inversions are three-note seventh shells (fifth omitted).':'Move a fingering between chords of the same quality; grey dashed shapes show other inversions.')+alteredHelp;
  const entries=triadCurriculumEntries(),index=entries.findIndex(e=>e.shell===state.shellMode&&e.group===state.triadGroup&&e.inversion===state.triadInversion&&e.pattern===CHUNKS[state.chunk]?.pattern&&e.degree===CHUNKS[state.chunk]?.chordDegree&&e.rootFret===CHUNKS[state.chunk]?.rootFret);
- $('lessonSequenceStatus').textContent=(state.shellMode?(ch.roman==='vii°7'?'Diminished-7 shell · 1–♭3–𝄫7':'Dominant-7 shell · 1–3–♭7'):'In-key triad · 1–3–5')+' · '+(index>=0?index+1+' / '+entries.length:'choose a shape')+' · '+({group:'by string group',quality:'majors then minors',shape:state.shapeRoute==='move'?'same fingering across compatible chords':'one chord through inversions'}[state.studyOrder]);
+ $('lessonSequenceStatus').textContent=(state.degreeFrame==='key'?'Key degrees · '+ch.pcs.map(keyDegreeDisplay).join('–'):state.shellMode?(ch.roman==='vii°7'?'Diminished-7 shell · 1–♭3–𝄫7':'Dominant-7 shell · 1–3–♭7'):'In-key triad · 1–3–5')+' · '+(index>=0?index+1+' / '+entries.length:'choose a shape')+' · '+({group:'by string group',quality:'majors then minors',shape:state.shapeRoute==='move'?'same fingering across compatible chords':'one chord through inversions'}[state.studyOrder]);
  document.querySelectorAll('#geometryInversions button').forEach(b=>{const i=b.dataset.inversion;const label=b.querySelector('.inv-label');if(label)label.textContent=state.shellMode?(i==='root'?'Root':i==='first'?'3rd':'7th'):(i==='root'?'Root':i==='first'?'1st':'2nd');b.setAttribute('aria-label',state.shellMode?(i==='root'?'Root in bass':i==='first'?'Third in bass':'Seventh in bass'):(i==='root'?'Root position':i==='first'?'First inversion, third in bass':'Second inversion, fifth in bass'));});
  const root=c.tones.find(t=>t.role===0),third=c.tones.find(t=>t.role===1),fifth=c.tones.find(t=>t.role===2);
  const pretty=t=>t?STRINGS[t.row].label+(t.fret===0?' open':t.fret):'?';
@@ -2114,11 +2274,16 @@ function geometryUI(){
   `The lowest-pitched note is the <b>${['root','third',ch.shell?'seventh':'fifth'][bass.role]}</b>. ${ch.shell?'This is an abbreviated shell voicing, not a full four-note seventh inversion.':`This is ${c.inversion==='root'?'root position':invNames[c.inversion].toLowerCase()+' inversion'}.`}`+relation;
  const sameShortcut=$('sameFretShortcut');if(sameShortcut)sameShortcut.onclick=()=>{const deg=state.triadDegree;chooseGeometry(2,'second');selectJourneyDegree(deg)};
  const degrees=FIFTH_CHAIN;
- $('geometryMatrix').innerHTML=degrees.flatMap(d=>STRING_GROUPS.map((g,gi)=>{
-   const t=triads()[d],selected=gi===state.triadGroup&&state.triadDegree===d;
-   return `<button type="button" data-map-group="${gi}" data-map-degree="${d}" aria-pressed="${selected}" title="${t.roman} ${t.label} on ${g}"><strong>${t.roman} · ${t.label}</strong>${g}</button>`;
- })).join('');
- $('geometryMatrix').querySelectorAll('button').forEach(btn=>btn.onclick=()=>{
+ $('geometryMatrix').innerHTML=STRING_GROUPS.map((g,gi)=>{
+   const graphic=Array.from({length:6},(_,r)=>`<span class="mini-string ${r>=3-gi&&r<=5-gi?'mini-selected':''}"></span>`).join('');
+   return `<section class="map-string-group"><button type="button" class="map-string-header" data-map-string="${gi}" aria-pressed="${gi===state.triadGroup}" aria-label="Select ${g} string group"><span class="mini-guitar" aria-hidden="true">${graphic}</span><strong>${g}</strong></button><div class="map-chord-grid">${degrees.map(d=>{
+    const t=triads()[d],selected=gi===state.triadGroup&&state.triadDegree===d;
+    const dots=t.pcs.map((pc,i)=>`<span class="map-tone" style="background:${colorForPitch(pc)}" title="${escapeHtml(t.names[i])} · key degree ${escapeHtml(keyDegreeDisplay(pc))}">${state.degreeFrame==='key'?escapeHtml(keyDegreeDisplay(pc)):state.degreeFrame==='both'?degreeNumberMarkup(chordFrameNumber(chordRoleNames(t)[i],keyDegreeDisplay(pc))):degreeNumberMarkup(chordRoleNames(t)[i])}</span>`).join('');
+    return `<button type="button" class="map-chord" data-map-group="${gi}" data-map-degree="${d}" aria-pressed="${selected}" aria-label="${escapeHtml(t.roman+' '+t.label+' on '+g)}" title="${escapeHtml(t.roman+' '+t.label+' · '+t.names.join(' – '))}"><strong>${t.roman} · ${t.label}</strong><span class="map-tones">${dots}</span></button>`;
+   }).join('')}</div></section>`;
+ }).join('');
+ $('geometryMatrix').querySelectorAll('[data-map-string]').forEach(btn=>btn.onclick=()=>chooseGeometry(Number(btn.dataset.mapString),state.triadInversion));
+ $('geometryMatrix').querySelectorAll('[data-map-degree]').forEach(btn=>btn.onclick=()=>{
   const d=Number(btn.dataset.mapDegree);if(!journeyDegrees().includes(d)){applyJourneyStage('seven');toast('Opened all seven diatonic chords.');}state.triadGroup=Number(btn.dataset.mapGroup);state.qualityPreview='diatonic';rebuildChunks();selectJourneyDegree(d);save();render();
  });
 }
@@ -2522,7 +2687,7 @@ function morphNamedTarget(pcs,hint,source){
  const match=Array.from({length:7},(_,d)=>morphLessonChord(d)).find(c=>c.pcs.slice().sort((a,b)=>a-b).join(',')===set);
  if(match)return match.roman+' '+match.label;
  const prefix=morphPitchName(hint.root);
- return prefix+(hint.quality==='minor'?'m':hint.quality==='dim'?'°':hint.quality==='aug'?' augmented':hint.quality==='sus4'?'sus4':'');
+ return prefix+(hint.quality==='minor'?'m':hint.quality==='dim'?'°':hint.quality==='aug'?' augmented':hint.quality==='sus4'?'sus4':hint.quality==='major-flat-five'?'(♭5)':'');
 }
 function morphFindShapes(degree){
  // A transformation may need an octave-up version of an open shape.
@@ -2548,24 +2713,24 @@ function morphPlan(kind=morph.kind){
  const chord=morphLessonChord(d),quality=chord.quality;
  if((kind==='borrow-iv'||kind==='secondary')&&state.tonality!=='major')return {error:'This example uses IV or ii from a major key. Choose a major key to practise the transformation.'};
  if(kind==='dominant'&&state.tonality!=='minor')return {error:'Minor v → major V is a minor-key transformation. Select a minor key on the circle of fifths.'};
- if((kind==='third'||kind==='relative'||kind==='root-half'||kind==='fifth')&&!['major','minor'].includes(quality))return {error:'Choose a major or minor triad for this transformation. Diminished triads require a different interval lesson.'};
+ if(quality==='dim'&&kind==='relative')return {error:'Diminished triads have no relative major or minor in the usual sense. Choose Change the fifth to make a minor triad, or Lower the root to make a major triad.'};
  if(kind==='borrow-iv'&&quality!=='major')return {error:'This borrowed iv example requires major IV.'};
  if(kind==='secondary'&&quality!=='minor')return {error:'This applied-dominant example requires minor ii.'};
  if(kind==='sus'&&quality!=='major')return {error:'A major V is needed for the suspension example.'};
  // Move precisely one voice on its original string; no transposition or hidden change of inversion.
  let role=1,delta=0,fromDelta=0,hint={root:chord.pc,quality:quality},description='',title='';
  if(kind==='third'){
-  delta=quality==='minor'?1:-1;hint.quality=quality==='minor'?'major':'minor';title='Alter the third';
-  description=quality==='minor'?'Raising the chord third one semitone makes the triad major. In minor keys, raising the third of minor v is how major V obtains its leading tone.':'Lowering the chord third one semitone makes the triad minor. On IV in a major key, this creates the borrowed minor iv colour.';
+  delta=quality==='minor'||quality==='dim'?1:-1;hint.quality=quality==='dim'?'major-flat-five':quality==='minor'?'major':'minor';title='Alter the third';
+  description=quality==='dim'?'Raise the minor third by one fret while keeping the diminished fifth. This creates a major-third, flat-fifth triad (1–3–♭5), not a normal major chord. For a conventional minor triad, raise the fifth instead.':quality==='minor'?'Raising the chord third one semitone makes the triad major. In minor keys, raising the third of minor v is how major V obtains its leading tone.':'Lowering the chord third one semitone makes the triad minor. On IV in a major key, this creates the borrowed minor iv colour.';
  }else if(kind==='relative'){
   if(quality==='minor'){role=0;delta=-2;hint={root:chord.pcs[1],quality:'major'};title='Relative major via the root';description='Lower the root of this minor triad a whole step. Its third and fifth stay fixed: the three pitches now spell the relative major triad. This changes the chord; a new key is established only by broader musical context.';}
   else{role=2;delta=2;hint={root:mod(chord.pcs[2]+2,12),quality:'minor'};title='Relative minor via the fifth';description='Raise the fifth of a major triad a whole step and leave the other two voices in place. The result is its relative minor triad: two common tones, one moving voice.';}
  }else if(kind==='root-half'){
-  role=0;delta=-1;hint={root:chord.pcs[1],quality:quality==='major'?'minor':'aug'};title='Lower the root by one semitone';
-  description=quality==='major'?'Moving the root down just one fret while keeping the third and fifth produces a minor triad rooted on the former third. It may function as iii in the original major key.':'Unlike the whole-step move to the relative major, lowering the root of a minor triad by just ONE fret produces an augmented sonority. In D minor, D–F–A becomes F–A–C♯. It needs careful context or resolution; it is not an ordinary relative-major substitution.';
+  role=0;delta=-1;hint={root:quality==='dim'?mod(chord.pc-1,12):chord.pcs[1],quality:quality==='dim'?'major':quality==='major'?'minor':'aug'};title='Lower the root by one semitone';
+  description=quality==='dim'?'Lowering the root of a diminished triad one semitone creates a major triad rooted on that lowered pitch. The other two notes stay fixed.':quality==='major'?'Moving the root down just one fret while keeping the third and fifth produces a minor triad rooted on the former third. It may function as iii in the original major key.':'Unlike the whole-step move to the relative major, lowering the root of a minor triad by just ONE fret produces an augmented sonority. In D minor, D–F–A becomes F–A–C♯. It needs careful context or resolution; it is not an ordinary relative-major substitution.';
  }else if(kind==='fifth'){
-  role=2;delta=quality==='major'?1:-1;hint.quality=quality==='major'?'aug':'dim';title='Alter the fifth';
-  description=quality==='major'?'Raising a major triad’s fifth one semitone makes an augmented triad. It adds tension rather than changing the overall key.':'Lowering a minor triad’s fifth one semitone creates a diminished triad, often unstable without harmonic context.';
+  role=2;delta=quality==='minor'?-1:1;hint.quality=quality==='dim'?'minor':quality==='major'?'aug':'dim';title='Alter the fifth';
+  description=quality==='dim'?'Raise the diminished fifth one fret to a perfect fifth. The minor third stays fixed, so the diminished triad becomes minor.':quality==='major'?'Raising a major triad’s fifth one semitone makes an augmented triad. It adds tension rather than changing the overall key.':'Lowering a minor triad’s fifth one semitone creates a diminished triad, often unstable without harmonic context.';
  }else if(kind==='borrow-iv'){
   role=1;delta=-1;hint.quality='minor';title='Borrow minor iv';
   description='In a major key, lower only the third of IV by one fret to create minor iv borrowed from the parallel minor. The new ♭6 colour often resolves beautifully down to the fifth over I. This changes the chord, not the established tonic.';
@@ -2611,8 +2776,8 @@ function morphPinMarkup(pc,root){
  const name=morphChordToneName(pc,root),number=morphPinNumber(pc,root);
  if(state.noteView==='colors')return {html:'',aria:name+' (colour only)'};
  if(state.noteView==='names')return {html:escapeHtml(name),aria:name};
- if(state.noteView==='degrees')return {html:escapeHtml(number),aria:name+', degree '+number};
- return {html:`<span class="morph-pin-letter">${escapeHtml(name)}</span><span class="morph-pin-number">${escapeHtml(number)}</span>`,aria:name+', degree '+number};
+ if(state.noteView==='degrees')return {html:degreeNumberMarkup(number),aria:name+', degree '+number};
+ return {html:`<span class="morph-pin-letter">${escapeHtml(name)}</span><span class="morph-pin-number">${degreeNumberMarkup(number)}</span>`,aria:name+', degree '+number};
 }
 function morphDegreeExplanation(plan){
  const src=plan.sourcePCs[plan.moveRole],dst=plan.targetPCs[plan.moveRole];
@@ -2629,7 +2794,8 @@ function morphDegreeExplanation(plan){
   `<span><b>New chord:</b> ${escapeHtml(plan.endChord)} · ${escapeHtml(tones)} = ${escapeHtml(newChordDegrees)} of the new chord; ${escapeHtml(newKeyDegrees)} of ${escapeHtml(modeLabel())}.</span>`;
 }
 function morphDraw(){
- document.querySelectorAll('.morph-pin').forEach(e=>e.remove());if(morph.phase==='off')return;
+ document.querySelectorAll('.morph-pin,.morph-motion').forEach(e=>e.remove());
+ if(morph.phase==='off')return;
  const plan=morph.locked&&morph.lastPlan?morph.lastPlan:morphPlan();if(plan.error)return;
  function pin(point,kind,root){
   const cell=$('fretboard').querySelector(`[data-row="${point.row}"][data-fret="${point.fret}"].fretcell, [data-row="${point.row}"][data-fret="${point.fret}"].open-cell`);
@@ -2639,11 +2805,24 @@ function morphDraw(){
   el.innerHTML=label.html;el.style.setProperty('--morph-color',colorForPitch(pc));el.setAttribute('aria-label',label.aria);cell.appendChild(el);
  }
  const after=morph.phase==='after';
- (after?plan.dst:plan.src).forEach(point=>pin(point,point.role===plan.moveRole?'morph-moving':'morph-still',after?plan.targetRoot:plan.sourceRoot));
+ (after?plan.dst:plan.src).forEach(point=>{
+  // In the changed chord, the moving voice is drawn by the travelling circular marker.
+  if(after&&point.role===plan.moveRole)return;
+  pin(point,point.role===plan.moveRole?'morph-moving':'morph-still',after?plan.targetRoot:plan.sourceRoot);
+ });
  const moving=(after?plan.src:plan.dst).find(p=>p.role===plan.moveRole);
  if(moving)pin(moving,after?'morph-origin':'morph-future',after?plan.sourceRoot:plan.targetRoot);
+ if(after){
+  const from=plan.src.find(p=>p.role===plan.moveRole),to=plan.dst.find(p=>p.role===plan.moveRole);
+  if(from&&to){
+   const src=mod(STRINGS[from.row].midi+from.fret,12),dst=mod(STRINGS[to.row].midi+to.fret,12);
+   drawMovingNoteArrow({row:from.row,fromFret:from.fret,toFret:to.fret,
+    fromName:morphChordToneName(src,plan.sourceRoot),toName:morphChordToneName(dst,plan.targetRoot),extraClass:'morph-motion'});
+  }
+ }
 }
 function morphRender(){
+ if(!morph.locked&&morph.kind==='relative'&&morphLessonChord(morphSelectedDegree()).quality==='dim')morph.kind='fifth';
  if(!$('morphLab'))return;document.body.classList.toggle('morph-demonstrating',morph.phase!=='off');
  document.querySelectorAll('#morphChoices button').forEach(b=>b.setAttribute('aria-pressed',String(morph.kind===b.dataset.morph)));
  const plan=morph.locked&&morph.lastPlan?morph.lastPlan:morphPlan(),invalid=!!plan.error;
@@ -2688,7 +2867,15 @@ function morphJamGrade(good){morph.attempts++;if(good)morph.success++;const stat
  $('v17MorphScore').textContent=`${stats.morphSuccess||0}/${stats.morphAttempts||0} self-rated changes found`;
  if(good){morphChooseJam()}else{morph.phase='start';morphRender();$('v17MorphMessage').textContent='Repeat slowly: locate all three starting notes, hold two, move one. Reveal when ready.';}
 }
+function morphNavigateTriad(step){
+ const current=morphPlan(),degree=current.error?morphSelectedDegree():current.degree;
+ const next=mod(degree+step,7);
+ if(state.journeyStage==='notes')applyJourneyStage('seven');
+ if(!['third','relative','root-half','fifth'].includes(morph.kind)|| (morph.kind==='relative'&&morphLessonChord(next).quality==='dim'))morph.kind=morphLessonChord(next).quality==='dim'?'fifth':'third';
+ selectJourneyDegree(next);morphSetKind(morph.kind,'start');
+}
 function morphBind(){
+ $('morphPrevTriad').onclick=()=>morphNavigateTriad(-1);$('morphNextTriad').onclick=()=>morphNavigateTriad(1);
  document.querySelectorAll('#morphChoices button').forEach(b=>b.onclick=()=>morphSetKind(b.dataset.morph));
  $('morphStart').onclick=()=>{if(borrowDemo.active)stopBorrowDemo();morph.phase='start';morphRender();$('neckSection').scrollIntoView({behavior:'smooth',block:'start'});};
  $('morphReveal').onclick=morphToggle;$('morphHear').onclick=morphHear;
@@ -2706,7 +2893,31 @@ function v17Bind(){if(!$('v17Coach'))return;
  $('v17ExportProgress').onclick=v17Export;$('v17ImportProgress').onclick=()=>$('v17ImportFile').click();$('v17ImportFile').onchange=v17Import;
 }
 
+function setupCompactNeckToolbar(){
+ const board=$('neckSection');if(!board||$('quickControlsDock'))return;
+ const dock=document.createElement('nav');dock.className='quick-controls-dock';dock.id='quickControlsDock';
+ dock.setAttribute('aria-label','Quick fretboard and triad learning controls');
+ dock.innerHTML=`
+  <div class="neck-toolbar-cluster note-display-cluster"><span class="neck-toolbar-label">Show</span><div class="quick-slot" data-quick-slot="view"></div><div class="quick-slot" data-quick-slot="degree"></div></div>
+  <div class="neck-toolbar-cluster shape-route-cluster"><div class="quick-slot" data-quick-slot="route"></div></div>
+  <div class="neck-toolbar-cluster inversions-cluster"><span class="neck-toolbar-label">Inversion</span><div class="quick-slot" data-quick-slot="inversion"></div></div>`;
+ const header=board.querySelector('.sectionhead');header.after(dock);
+ for(const [slot,id] of [['view','keyViewButtons'],['degree','degreeFrameControls'],['route','studyOrderButtons'],['inversion','geometryInversions']]){
+  const node=$(id),target=dock.querySelector(`[data-quick-slot="${slot}"]`);
+  if(node&&target)target.appendChild(node);
+ }
+ const stringLabels=['EAD','ADG','DGB','GBe'];
+ document.querySelectorAll('#geometryGroups .group-guitar-button').forEach((button,i)=>{
+  button.querySelector('.mini-guitar')?.remove();
+  const label=button.querySelector('.group-guitar-label');if(label)label.textContent=stringLabels[i];
+  button.title=MORPH_GROUPS[i]+' strings';
+ });
+ const fifths=$('circleOpen'),top=document.querySelector('.topline');
+ if(fifths&&top){top.appendChild(fifths);fifths.classList.add('fifths-top-button');}
+ $('dateBadge').classList.add('visually-hidden');
+}
 function bind(){
+ setupCompactNeckToolbar();
  v17Bind();morphBind();setupMobilePanels();setupCompanion();setupContextualLearningControls();setupOnboarding();
  document.querySelectorAll('[data-journey]').forEach(b=>b.onclick=()=>applyJourneyStage(b.dataset.journey,{scroll:true}));
  $('journeyNextStage').onclick=advanceJourney;
@@ -2719,7 +2930,7 @@ function bind(){
  $('pickSuggested').onclick=()=>{setChunk(chooseNext(state.key));$('neckSection').scrollIntoView({behavior:'smooth',block:'start'})};
  $('previousLearned').onclick=returnToPreviousLearned;
  document.querySelectorAll('#degreeFrameControls button').forEach(b=>b.onclick=()=>{
-  state.degreeFrame=b.dataset.degreeFrame;save();legend();degreeReferenceUI();board();morphRender();
+  state.degreeFrame=b.dataset.degreeFrame;save();render();
  });
  function activateKeyExplorer(){
   if(state.studyMode!=='scale'||state.journeyStage!=='notes'){applyJourneyStage('notes');}
@@ -2727,7 +2938,7 @@ function bind(){
   save();render();
  }
  document.querySelectorAll('#keyViewButtons button').forEach(b=>b.onclick=()=>{
-  state.noteView=b.dataset.keyView;save();renderKeyExplorerUI();board();morphRender();
+  state.noteView=b.dataset.keyView;save();render();
   toast(({names:'Showing note letters.',both:'Showing colours, note letters and degrees.',degrees:'Showing degrees; select Chord / Key to set their reference.',colors:'Showing pitch colours without labels.'})[state.noteView]);
  });
  $('showChromatic').onchange=e=>{state.showChromatic=e.target.checked;activateKeyExplorer();};
