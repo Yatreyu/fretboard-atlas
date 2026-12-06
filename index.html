@@ -909,7 +909,40 @@ body:not(.shape-controls-enabled) #quickControlsDock .shape-route-cluster,body:n
 .borrow-demo-pin.chromatic{background:var(--demo-background)!important}
 @keyframes pitch-colour-travel{0%,18%{transform:translateX(0);background-color:var(--from-color)}78%,100%{transform:translateX(var(--travel-x));background-color:var(--to-color)}}
 @media(prefers-reduced-motion:reduce){.borrow-semitone-anchor .borrow-semitone-moving-pin{animation:none;transform:translateX(var(--travel-x));background:var(--to-color)}}
-</style></head>
+</style>
+<style>
+/* V17.16 — Position Circle of Fifths at top of iframe */
+html.embedded-app .circle-selector {
+    top: max(10px, env(safe-area-inset-top));
+    transform: translateX(-50%);
+    margin: 0;
+    max-height: calc(100dvh - max(10px, env(safe-area-inset-top)) - 10px);
+}
+
+.circle-selector .circlewrap {
+    flex-shrink: 0;
+}
+
+@media (max-width: 800px) {
+    .circle-selector {
+        top: max(8px, env(safe-area-inset-top));
+        transform: translateX(-50%);
+        margin: 0;
+        max-height: calc(100dvh - max(8px, env(safe-area-inset-top)) - 8px);
+    }
+
+    .circle-selector .circlewrap {
+        width: min(100%, 330px);
+    }
+}
+</style>
+
+<script>
+if (window.self !== window.top) {
+    document.documentElement.classList.add("embedded-app");
+}
+</script>
+</head>
 <body>
 <main class="shell">
 <header class="topline"><div><div class="eyebrow">Guitar · Hear / Find / Play / Remember</div><h1>Fretboard Atlas <span class="tiny" style="font-size:11px;color:#dfc78b">V17.15</span></h1><p class="subhead">Learn fretboard positions, move triad shapes between chords, and improvise over real changes.</p></div><span class="tag" id="dateBadge">Practice &amp; reviews</span></header>
